@@ -13,7 +13,7 @@ The bracket numbers match the in-text citations, table, and figure labels used t
 
 ## Supplementary Table and Figures
 
-[`Supplementary.pdf`](Supplementary.pdf) contains:
+[`supplementary.pdf`](supplementary.pdf) contains:
 - **Figure S1** — Distribution of study designs among included studies (N = 31)
 - **Table S1** — Digital modality by tool origin among included studies (N = 31)
 - **Figure S2** — Constructs used to approximate loneliness across included studies (N = 31)
